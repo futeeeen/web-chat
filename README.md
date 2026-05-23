@@ -109,4 +109,3 @@ npx firebase-tools deploy
 ## 📜 安全與許可聲明
 本專案的資料安全性完全透過 Google Firestore 控制台配置的 **安全性規則 (Security Rules)** 以及本專案特有的 **每日計數阻擋機制 (API Limit Guard)** 雙層把關，任何未授權使用者皆無法存取敏感後台設定。
 
-*由 Antigravity 團隊精心設計，祝您使用愉快！* 🌌
